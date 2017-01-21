@@ -1,8 +1,9 @@
 #Directory
 * Name
+  * STRING
 * Image - Background
 * Image - Folder
-* List of [Rack](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
+* List of [Rack](./#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
 
 #Rack
 * Name
