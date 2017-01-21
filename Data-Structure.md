@@ -20,20 +20,27 @@
 * Rack Heat Dissipation (BTU/hr)
   * DECIMAL
 
-* List of Rus [[Rackitem](./Data-Structure/#rackitem)]
-* List of inaccessible RUs
-
 #RU
-* List of RackItems [[Rackitem](./Data-Structure/#rackitem)]
+* Associated RackItems
+  * List of RackItems [[Rackitem](./Data-Structure/#rackitem)]
+  * NULL if nothing is in RU
 
 #RackItem
 * Model
-* RU []
+  * Associated Model
+* Associated RU
+  * ARRAY of associated RU
+  * length of array will be the height of the RackItem
 * Label
+  * STRING
 * Asset Tag
+  * STRING
 * Description
+  * STRING
 * Direction (Front, Rear)
+  * CHAR[1]
 * Category (switch, shelf, cable manager, etc)
+  * STRING
 * Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
 * Location (Front/Rear)
   * CHAR[1]
@@ -43,6 +50,8 @@
   * DECIMAL
 * Associated Plugs 
   * List of [[Plug](./Data-Structure/#plug)]
+
+#Model
 
 #Ports
 * Port Amount
