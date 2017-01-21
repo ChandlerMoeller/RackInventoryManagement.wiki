@@ -34,11 +34,11 @@
 * Port Type (Fiber/Copper)
 * Port Speed (TenGig, GigE, FastEthernet, etc)
 * PoE (T/F)
-* Connected Wire Array of tuples? [[Wire](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#wire]
+* Connected Wire Array of tuples? [([Wire](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#wire], label)]
 
 #Wire
 * Asset Tag
-* Connected To [([Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), label), ([Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)], label)
+* Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), [Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
 * Wire Type (Fiber, Copper)
 
 ###Fiber
