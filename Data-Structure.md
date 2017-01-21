@@ -54,7 +54,7 @@
   * List of [[Plug](./Data-Structure/#plug)]
 * Associated Ports
   * OVERRIDES MODEL
-   List of [[Port](./Data-Structure/#port)]
+  * List of [[Port](./Data-Structure/#port)]
 
 #Model
 * Category (switch, shelf, cable manager, etc)
