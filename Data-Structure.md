@@ -39,19 +39,34 @@
   * STRING
 * Direction (Front, Rear)
   * CHAR[1]
-* Category (switch, shelf, cable manager, etc)
-  * STRING
 * Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
 * Location (Front/Rear)
   * CHAR[1]
+
+* System Power
+  * OVERRIDES MODEL
+  * DECIMAL
+* Heat Dissipation
+  * OVERRIDES MODEL
+  * DECIMAL
+* Associated Plugs 
+  * OVERRIDES MODEL
+  * List of [[Plug](./Data-Structure/#plug)]
+* Associated Ports
+  * OVERRIDES MODEL
+   List of [[Port](./Data-Structure/#port)]
+
+#Model
+* Category (switch, shelf, cable manager, etc)
+  * STRING
 * System Power
   * DECIMAL
 * Heat Dissipation
   * DECIMAL
 * Associated Plugs 
   * List of [[Plug](./Data-Structure/#plug)]
-
-#Model
+* Associated Ports
+   List of [[Port](./Data-Structure/#port)]
 
 #Ports
 * Port Amount
