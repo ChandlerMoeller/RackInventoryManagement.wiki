@@ -9,10 +9,15 @@
 * Image - Folder
 * List of associated Images
 * Height
-* List of RackItems [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
-* List of inaccessible RUs
+* List of RU [RU]
 * Rack System Power (Watts)
 * Rack Heat Dissipation (BTU/hr)
+
+* List of Rus [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#ru)]
+* List of inaccessible RUs
+
+#RU
+* List of RackItems [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
 
 #RackItem
 * Model
@@ -38,6 +43,7 @@
 #Wire
 * Asset Tag
 * Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), [Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
+
 * Wire Type (Fiber, Copper)
 
 ###Fiber
