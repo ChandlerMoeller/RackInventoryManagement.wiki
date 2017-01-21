@@ -23,22 +23,22 @@
 * Description
 * Direction (Front, Rear)
 * Category (switch, shelf, cable manager, etc)
-* Unmounted RackItems on top [RackItem]
+* Unmounted RackItems on top [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
 * Location (Front/Rear)
 * System Power
 * Heat Dissipation
-* List of Plugs [Plug]
+* List of Plugs [[Plug](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#plug)]
 
 #Ports
 * Port Amount
 * Port Type (Fiber/Copper)
 * Port Speed (TenGig, GigE, FastEthernet, etc)
 * PoE (T/F)
-* Connected Wire Array of tuples? [(Wire, label)]
+* Connected Wire Array of tuples? [([Wire](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#wire), label)]
 
 #Wire
 * Asset Tag
-* Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), Rackitem]
+* Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), [Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
 * Wire Type (Fiber, Copper)
 
 ###Fiber
