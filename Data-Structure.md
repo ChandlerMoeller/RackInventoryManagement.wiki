@@ -14,7 +14,7 @@
 * Rack System Power (Watts)
 * Rack Heat Dissipation (BTU/hr)
 
-* List of Rus [[Rackitem](./Data-Structure/#ru)]
+* List of Rus [[Rackitem](./Data-Structure/#rackitem)]
 * List of inaccessible RUs
 
 #RU
