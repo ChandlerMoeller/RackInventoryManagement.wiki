@@ -50,4 +50,4 @@
 
 #Plug
 * Label
-* Outlet Plug Type (NEMA 5-20, L6-30, L6-15, ...)
+* Outlet Plug Type (NEMA 5-20, NEMA L6-30, NEMA L6-15, ...)
