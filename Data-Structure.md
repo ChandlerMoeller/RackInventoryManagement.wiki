@@ -36,31 +36,45 @@
 * Category (switch, shelf, cable manager, etc)
 * Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
 * Location (Front/Rear)
+  * CHAR[1]
 * System Power
+  * DECIMAL
 * Heat Dissipation
-* List of Plugs [[Plug](./Data-Structure/#plug)]
+  * DECIMAL
+* Associated Plugs 
+  * List of [[Plug](./Data-Structure/#plug)]
 
 #Ports
 * Port Amount
+  * INT
 * Port Type (Fiber/Copper)
+  * INT
 * Port Speed (TenGig, GigE, FastEthernet, etc)
-* PoE (T/F)
+  * STRING
+* PoE
+  * BOOLEAN
 * Connected Wire Array [([Wire](./Data-Structure/#wire), label)]
 
 #Wire
 * Asset Tag
 * Connected To [[Rackitem](./Data-Structure/#rackitem), [Rackitem](./Data-Structure/#rackitem)]
-
 * Wire Type (Fiber, Copper)
+  * INT
 
 ###Fiber
 * Wire Type (SM, MM)
+  * INT
 * Microns (50/125, 62.5/125, 9/125)
+  * INT
 * Connector Type (LC, SC, ST, ...)
+  * CHAR[2]
 
 ###Copper
 * Wire Type (Cat5e, Cat6, ...)
+  * CHAR[2]
 
 #Plug
 * Label
+  * STRING
 * Outlet Plug Type (NEMA 5-20, NEMA L6-30, NEMA L6-15, ...)
+  * CHAR[4]
