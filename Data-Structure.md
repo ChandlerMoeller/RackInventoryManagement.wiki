@@ -3,7 +3,7 @@
   * STRING
 * Image - Background
 * Image - Folder
-* List of [Rack](./#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
+* List of [Rack](./Data-Structure/#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
 
 #Rack
 * Name
