@@ -3,7 +3,7 @@
   * STRING
 * Image - Background
 * Image - Folder
-* List of [Rack](./Data-Structure/#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
+* List of [Rack](./Data-Structure/#rack) and [Directory](./Data-Structure/#directory)
 
 #Rack
 * Name
@@ -14,11 +14,11 @@
 * Rack System Power (Watts)
 * Rack Heat Dissipation (BTU/hr)
 
-* List of Rus [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#ru)]
+* List of Rus [[Rackitem](./Data-Structure/#ru)]
 * List of inaccessible RUs
 
 #RU
-* List of RackItems [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
+* List of RackItems [[Rackitem](./Data-Structure/#rackitem)]
 
 #RackItem
 * Model
@@ -28,22 +28,22 @@
 * Description
 * Direction (Front, Rear)
 * Category (switch, shelf, cable manager, etc)
-* Unmounted RackItems on top [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
+* Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
 * Location (Front/Rear)
 * System Power
 * Heat Dissipation
-* List of Plugs [[Plug](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#plug)]
+* List of Plugs [[Plug](./Data-Structure/#plug)]
 
 #Ports
 * Port Amount
 * Port Type (Fiber/Copper)
 * Port Speed (TenGig, GigE, FastEthernet, etc)
 * PoE (T/F)
-* Connected Wire Array [([Wire](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#wire), label)]
+* Connected Wire Array [([Wire](./Data-Structure/#wire), label)]
 
 #Wire
 * Asset Tag
-* Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem), [Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
+* Connected To [[Rackitem](./Data-Structure/#rackitem), [Rackitem](./Data-Structure/#rackitem)]
 
 * Wire Type (Fiber, Copper)
 
