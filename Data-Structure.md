@@ -5,7 +5,51 @@
 * List of Racks and Directories
 
 #Rack
+* Name
+* Image - Folder
+* List of associated Images
+* Height
+* List of RackItems
+* List of inaccessible RUs
+* Rack System Power (Watts)
+* Rack Heat Dissipation (BTU/hr)
+
+
 #RackItem
+* Model
+* RU []
+* Label
+* Asset Tag
+* Description
+* Direction (Front, Rear)
+* Category (switch, shelf, cable manager, etc)
+* Unmounted RackItems on top [RackItem]
+* Location (Front/Rear)
+* System Power
+* Heat Dissipation
+* List of Plugs [Plug]
+
 #Ports
+* Port Amount
+* Port Type (Fiber/Copper)
+* Port Speed (TenGig, GigE, FastEthernet, etc)
+* PoE (T/F)
+* Connected Wire Array of tuples? [(Wire, label)]
+
 #Wire
+* Asset Tag
+* Connected To [Rackitem, Rackitem]
+* Wire Type (Fiber, Copper)
+
+###Fiber
+* Wire Type (SM, MM)
+* Microns (50/125, 62.5/125, 9/125)
+* Connector Type (LC, SC, ST, ...)
+
+###Copper
+* Wire Type (Cat5e, Cat6, ...)
+
+
 #Plug
+* Label
+* Outlet Plug Type
