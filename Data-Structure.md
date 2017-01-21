@@ -2,14 +2,14 @@
 * Name
 * Image - Background
 * Image - Folder
-* List of Racks and Directories
+* List of [Rack](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rack) and [Directory](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#directory)
 
 #Rack
 * Name
 * Image - Folder
 * List of associated Images
 * Height
-* List of RackItems
+* List of RackItems [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#rackitem)]
 * List of inaccessible RUs
 * Rack System Power (Watts)
 * Rack Heat Dissipation (BTU/hr)
