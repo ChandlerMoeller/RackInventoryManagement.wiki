@@ -3,16 +3,22 @@
   * STRING
 * Image - Background
 * Image - Folder
-* List of [Rack](./Data-Structure/#rack) and [Directory](./Data-Structure/#directory)
+* Contents
+  * List of [Rack](./Data-Structure/#rack) and [Directory](./Data-Structure/#directory)
 
 #Rack
 * Name
+  * STRING
 * Image - Folder
 * List of associated Images
 * Height
-* List of RU [RU]
+  * DECIMAL
+* RU
+  * ARRAY of RU of size Height
 * Rack System Power (Watts)
+  * DECIMAL
 * Rack Heat Dissipation (BTU/hr)
+  * DECIMAL
 
 * List of Rus [[Rackitem](./Data-Structure/#rackitem)]
 * List of inaccessible RUs
