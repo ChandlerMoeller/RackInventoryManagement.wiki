@@ -14,7 +14,6 @@
 * Rack System Power (Watts)
 * Rack Heat Dissipation (BTU/hr)
 
-
 #RackItem
 * Model
 * RU []
@@ -49,7 +48,6 @@
 ###Copper
 * Wire Type (Cat5e, Cat6, ...)
 
-
 #Plug
 * Label
-* Outlet Plug Type
+* Outlet Plug Type (NEMA 5-20, L6-30, L6-15, ...)
