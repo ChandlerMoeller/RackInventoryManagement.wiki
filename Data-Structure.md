@@ -38,7 +38,7 @@
 
 #Wire
 * Asset Tag
-* Connected To [Rackitem, Rackitem]
+* Connected To [[Rackitem](https://github.com/ChandlerMoeller/RackInventoryManagement/wiki/Data-Structure#RackItem), Rackitem]
 * Wire Type (Fiber, Copper)
 
 ###Fiber
