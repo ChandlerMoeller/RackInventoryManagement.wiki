@@ -3,8 +3,10 @@
   * STRING
 * Image - Background
 * Image - Folder
-* Contents
-  * List of [Rack](./Data-Structure/#rack) and [Directory](./Data-Structure/#directory)
+* Contents - Rack
+  * List of [Rack](./Data-Structure/#rack)
+* Contents - Directory
+  * List of [Directory](./Data-Structure/#directory)
 
 #Rack
 * Name
