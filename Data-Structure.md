@@ -57,6 +57,8 @@
   * List of [[Port](./Data-Structure/#port)]
 
 #Model
+* Model
+  * STRING
 * Category (switch, shelf, cable manager, etc)
   * STRING
 * System Power
@@ -81,7 +83,7 @@
 
 #Wire
 * Asset Tag
-* Connected To [[Rackitem](./Data-Structure/#rackitem), [Rackitem](./Data-Structure/#rackitem)]
+* Connected To [[Rackitem](./Data-Structure/#port), [Rackitem](./Data-Structure/#port)]
 * Wire Type (Fiber, Copper)
   * INT
 
