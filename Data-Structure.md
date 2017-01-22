@@ -91,7 +91,7 @@
   * INT
 
 ###Fiber
-* Wire Type (SM, MM)
+* WireCat (SM, MM)
   * INT
 * Microns (50/125, 62.5/125, 9/125)
   * INT
@@ -99,7 +99,7 @@
   * CHAR[2]
 
 ###Copper
-* Wire Type (Cat5e, Cat6, ...)
+* WireCat (Cat5e, Cat6, ...)
   * CHAR[2]
 
 #Plug
