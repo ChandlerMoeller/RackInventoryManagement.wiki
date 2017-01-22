@@ -16,16 +16,11 @@
 * Height
   * INT
 * RU
-  * ARRAY of RU of size Height
+  * ARRAY of RackItem of size Height
 * Rack System Power (Watts)
   * DECIMAL
 * Rack Heat Dissipation (BTU/hr)
   * DECIMAL
-
-#RU
-* Associated RackItems
-  * List of RackItems [[Rackitem](./Data-Structure/#rackitem)]
-  * NULL if nothing is in RU
 
 #RackItem
 * Model
