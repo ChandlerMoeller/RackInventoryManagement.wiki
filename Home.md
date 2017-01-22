@@ -14,4 +14,4 @@ Welcome to the Rack Inventory Management wiki!
 
 ## Contents
 
-- [Data Structure](../Data-Structure)
+- [Data Structure](Data-Structure)
