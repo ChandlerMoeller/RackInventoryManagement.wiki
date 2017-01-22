@@ -14,7 +14,7 @@
 * Image - Folder
 * List of associated Images
 * Height
-  * DECIMAL
+  * INT
 * RU
   * ARRAY of RU of size Height
 * Rack System Power (Watts)
