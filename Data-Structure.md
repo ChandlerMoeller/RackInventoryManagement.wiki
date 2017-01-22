@@ -30,6 +30,7 @@
 #RackItem
 * Model
   * Associated Model
+  * Used as default values
 * Associated RU
   * ARRAY of associated RU
   * length of array will be the height of the RackItem
@@ -72,16 +73,17 @@
 * Associated Ports
   * List of [[Port](./Data-Structure/#port)]
 
-#Ports
-* Port Amount
-  * INT
+#Port
+* Label
+  * STRING
 * Port Type (Fiber/Copper)
   * INT
 * Port Speed (TenGig, GigE, FastEthernet, etc)
   * STRING
 * PoE
   * BOOLEAN
-* Connected Wire Array [([Wire](./Data-Structure/#wire), label)]
+* Wire
+  * [Wire](./Data-Structure/#wire)
 
 #Wire
 * Asset Tag
