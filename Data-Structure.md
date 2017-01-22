@@ -9,78 +9,79 @@
   * List of [Directory](./Data-Structure/#directory)
 
 #Rack
+* Directory
+  * INT
+* HeatDissipation (BTU/hr)
+  * DECIMAL
+* Height
+  * INT
 * Name
   * STRING
 * Image - Folder
 * List of associated Images
-* Height
-  * INT
 * RU
   * ARRAY of RackItem of size Height
-* Rack System Power (Watts)
-  * DECIMAL
-* Rack Heat Dissipation (BTU/hr)
+* SystemPower (Watts)
   * DECIMAL
 
 #RackItem
-* Model
-  * Associated Model
-  * Used as default values
+* Asset Tag
+  * STRING
 * Associated RU
   * ARRAY of associated RU
   * length of array will be the height of the RackItem
-* Label
-  * STRING
-* Asset Tag
-  * STRING
-* SN
-  * INT
 * Description
   * STRING
 * Direction (Front, Rear)
   * CHAR[1]
-* Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
+* Heat Dissipation
+  * OVERRIDES MODEL
+  * DECIMAL
+* IsMounted
+  * BOOLEAN
+* Label
+  * STRING
 * Location (Front/Rear)
   * CHAR[1]
-
+* Model
+  * Associated Model
+  * Used as default values
+* Unmounted RackItems on top [[Rackitem](./Data-Structure/#rackitem)]
+* Plug
+  * OVERRIDES MODEL
+  * List of [[Plug](./Data-Structure/#plug)]
+* Port
+  * OVERRIDES MODEL
+  * List of [[Port](./Data-Structure/#port)]
+* SN
+  * INT
 * System Power
   * OVERRIDES MODEL
   * DECIMAL
-* Heat Dissipation
-  * OVERRIDES MODEL
-  * DECIMAL
-* Associated Plugs 
-  * OVERRIDES MODEL
-  * List of [[Plug](./Data-Structure/#plug)]
-* Associated Ports
-  * OVERRIDES MODEL
-  * List of [[Port](./Data-Structure/#port)]
 
 #Model
-* Model
-  * STRING
-* Vendor
-  * STRING
 * Category (switch, shelf, cable manager, etc)
   * STRING
-* System Power
-  * DECIMAL
 * Heat Dissipation
   * DECIMAL
-* Associated Plugs 
-  * List of [[Plug](./Data-Structure/#plug)]
-* Associated Ports
+* Model
+  * STRING
+* Port
   * List of [[Port](./Data-Structure/#port)]
+* System Power
+  * DECIMAL
+* Vendor
+  * STRING
 
 #Port
 * Label
   * STRING
-* Port Type (Fiber/Copper)
-  * INT
-* Port Speed (TenGig, GigE, FastEthernet, etc)
-  * STRING
 * PoE
   * BOOLEAN
+* Port Speed (TenGig, GigE, FastEthernet, etc)
+  * STRING
+* Port Type (Fiber/Copper)
+  * INT
 * Wire
   * [Wire](./Data-Structure/#wire)
 
@@ -95,7 +96,7 @@
   * INT
 * Microns (50/125, 62.5/125, 9/125)
   * INT
-* Connector Type (LC, SC, ST, ...)
+* ConType (LC, SC, ST, ...)
   * CHAR[2]
 
 ###Copper
@@ -105,5 +106,7 @@
 #Plug
 * Label
   * STRING
-* Outlet Plug Type (NEMA 5-20, NEMA L6-30, NEMA L6-15, ...)
+* OutletType (NEMA 5-20, NEMA L6-30, NEMA L6-15, ...)
   * CHAR[4]
+* RackItem
+  * INT
