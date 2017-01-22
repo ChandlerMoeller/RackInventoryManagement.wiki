@@ -33,6 +33,8 @@
   * STRING
 * Asset Tag
   * STRING
+* SN
+  * INT
 * Description
   * STRING
 * Direction (Front, Rear)
@@ -56,6 +58,8 @@
 
 #Model
 * Model
+  * STRING
+* Vendor
   * STRING
 * Category (switch, shelf, cable manager, etc)
   * STRING
