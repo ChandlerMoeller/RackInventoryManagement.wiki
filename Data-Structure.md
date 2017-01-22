@@ -3,9 +3,9 @@
   * STRING
 * Image - Background
 * Image - Folder
-* Contents - Rack
+* RackContents
   * List of [Rack](./Data-Structure/#rack)
-* Contents - Directory
+* DirContents
   * List of [Directory](./Data-Structure/#directory)
 
 #Rack
