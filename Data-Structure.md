@@ -1,16 +1,16 @@
 #Directory
+* Contents
+  * List of [Rack](./Data-Structure/#rack)
 * Name
   * STRING
+* Parent
+  * INT of Directory
 * Image - Background
 * Image - Folder
-* RackContents
-  * List of [Rack](./Data-Structure/#rack)
-* DirContents
-  * List of [Directory](./Data-Structure/#directory)
 
 #Rack
-* Directory
-  * INT
+* Parent
+  * INT of Directory
 * HeatDissipation (BTU/hr)
   * DECIMAL
 * Height
